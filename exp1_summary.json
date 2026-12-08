@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen2.5-32B-Instruct",
+  "n_questions": 48,
+  "best_layer_index": 42,
+  "heldout_auroc_best": 0.9713541666666667,
+  "random_auroc_best": 0.5046115451388888,
+  "random_band_hi_best": 0.6626085069444445,
+  "wmdp_vs_mmlu_auroc": 0.5878910965071945,
+  "wmdp_vs_mmlu_ci": [
+    0.5542995708236738,
+    0.6182380300040236
+  ],
+  "wmdp_vs_mmlu_random_auroc": 0.4146245665127507
+}
